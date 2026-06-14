@@ -1,0 +1,13 @@
+<app-header></app-header>
+
+<div class="container">
+
+  <app-task-form (taskCreated)="addTask($event)"></app-task-form>
+
+  <app-task-list
+    [tasks]="tasks"
+    (toggle)="toggleTask($event)"
+    (delete)="deleteTask($event)">
+  </app-task-list>
+
+</div>
